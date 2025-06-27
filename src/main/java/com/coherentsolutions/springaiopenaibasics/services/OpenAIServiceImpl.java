@@ -47,6 +47,8 @@ public class OpenAIServiceImpl implements OpenAIService {
         BeanOutputConverter<GetCapitalWithInfoResponse> converter = new BeanOutputConverter<>(GetCapitalWithInfoResponse.class);
         String format = converter.getFormat();
 
+        System.out.println(format);
+
         // In Spring AI M7, PromptTemplate is in a different package
         PromptTemplate promptTemplate = new PromptTemplate(getCapitalPromptWithInfo);
 

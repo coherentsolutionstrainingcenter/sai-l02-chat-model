@@ -72,7 +72,7 @@ public class OpenAIServiceImpl implements OpenAIService {
         String responseString;
         try {
             JsonNode jsonNode = objectMapper.readTree(response.getResult().getOutput().getText());
-            responseString = jsonNode.get("answer").asText();
+            responseString = jsonNode.get("result").asText();
         } catch (JsonProcessingException e) {
             throw new RuntimeException(e);
         }

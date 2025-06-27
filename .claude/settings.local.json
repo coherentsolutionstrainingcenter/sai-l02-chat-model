@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(afplay:*)",
+      "Bash(rg:*)",
+      "Bash(./mvnw test:*)"
+    ],
+    "deny": []
+  }
+}
